@@ -1,0 +1,12 @@
+{
+  "appId": "com.throwryuken.fireside",
+  "appName": "Fireside",
+  "versionName": "1.2.1",
+  "versionCode": 10201,
+  "apkUrl": "https://github.com/throwryuken/app-releases/releases/download/fireside-v1.2.1/Fireside-v1.2.1.APK",
+  "apkSize": 5761845,
+  "apkSha256": "59d99b1d4ccee0425089b5667a5a294fe23b7b0f195f543bd6449e5efe71528e",
+  "certSha256": "5e3b3d64d9f56dff18fd6ea56a1b36310c7220c601ee2f2cfe49d51bd26f18d7",
+  "publishedAt": "2026-12-22T22:26:13.000Z",
+  "notes": "Added in-app updater (Settings Check for updates button + silent auto-check on open). One-time reinstall required (new dedicated release key)."
+}

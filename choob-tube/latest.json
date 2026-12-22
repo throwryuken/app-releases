@@ -1,0 +1,12 @@
+{
+  "appId": "com.throwryuken.choobtube",
+  "appName": "CHOOB TUBE",
+  "versionName": "0.6.8",
+  "versionCode": 608,
+  "apkUrl": "https://github.com/throwryuken/app-releases/releases/download/choob-tube-v0.6.8/CHOOB-TUBE-v0.6.8.APK",
+  "apkSize": 57029363,
+  "apkSha256": "659bd1cbee503a1de47ae4139a7089c3f80c1daabf39779e06e390fd092599db",
+  "certSha256": "d565c3bfdb73087a42e87b045a601118b287c07ec2dd068d7ed7089cfb768fd3",
+  "publishedAt": "2026-12-22T22:26:13.000Z",
+  "notes": "Added in-app updater (Settings Check for updates button + silent auto-check on open). One-time reinstall required (new dedicated release key)."
+}

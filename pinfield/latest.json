@@ -1,0 +1,12 @@
+{
+  "appId": "app.pinfield.mobile",
+  "appName": "PINFIELD",
+  "versionName": "0.6.9-field-test",
+  "versionCode": 17,
+  "apkUrl": "https://github.com/throwryuken/app-releases/releases/download/pinfield-v0.6.9-build17/PINFIELD-v0.6.9-build17.APK",
+  "apkSize": 15884550,
+  "apkSha256": "5100d1037ba82013e3aa650ed2e0daaeb190412847f6631fbca9ab9a4f21013b",
+  "certSha256": "17d158145e3088b5fb859d7d4afa4f1448d05a11ee2632a378c1b0f0e8417b6d",
+  "publishedAt": "2026-12-22T22:26:13.000Z",
+  "notes": "Added in-app updater (About Check for updates button + silent auto-check on open). In-place update with existing pinfield-test.p12 key."
+}

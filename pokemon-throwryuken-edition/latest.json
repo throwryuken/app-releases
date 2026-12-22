@@ -1,0 +1,12 @@
+{
+  "appId": "com.throwryuken.pokemonthrowryuken",
+  "appName": "Pokemon Throwryuken Edition",
+  "versionName": "1.3.3",
+  "versionCode": 11,
+  "apkUrl": "https://github.com/throwryuken/app-releases/releases/download/pokemon-throwryuken-edition-v1.3.3/POKEMON-THROWRYUKEN-EDITION-v1.3.3.APK",
+  "apkSize": 4913378,
+  "apkSha256": "482682fd972aa1557366554027b5ff2f581cfaf4057fae4bf180bb4d0e2af209",
+  "certSha256": "40c44caab92330e748d50eefb1c000a6b51e5279a3c3929a87016dc179d9fa51",
+  "publishedAt": "2026-12-22T22:26:13.000Z",
+  "notes": "Added in-app updater (top-right Updates button + silent auto-check on open). One-time reinstall required (new dedicated release key)."
+}

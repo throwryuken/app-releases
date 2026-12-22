@@ -1,0 +1,12 @@
+{
+  "appId": "com.throwryuken.highstorm",
+  "appName": "HIGHSTORM",
+  "versionName": "0.3.4",
+  "versionCode": 304,
+  "apkUrl": "https://github.com/throwryuken/app-releases/releases/download/highstorm-v0.3.4/HIGHSTORM-v0.3.4.APK",
+  "apkSize": 6212656,
+  "apkSha256": "4e83886d5413ced3dd476d8d237a3ceb7743532589a1fe134b0249d72e960559",
+  "certSha256": "4af91402b207ea3fcd4b838bfcb74de2a1f210fb555f6d918900464eb122b07d",
+  "publishedAt": "2026-12-22T22:26:13.000Z",
+  "notes": "Added in-app updater (Options Check for updates button + silent auto-check on open). In-place update with existing release key."
+}
