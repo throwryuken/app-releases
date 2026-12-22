@@ -1,0 +1,12 @@
+{
+  "appId": "com.throwryuken.sacred2048",
+  "appName": "SACRED 2048",
+  "versionName": "55.6.0",
+  "versionCode": 55600,
+  "apkUrl": "https://github.com/throwryuken/app-releases/releases/download/sacred-2048-v55.6.0/SACRED-2048-v55.6.0.APK",
+  "apkSize": 34761247,
+  "apkSha256": "8a33159bd274ee5dc3106885d58e11bbe8d3617b9a3631266c5f9da6c1310fc1",
+  "certSha256": "528f07ef18802fa013fe262f945fc42367ac9182487e88f78ee8303085f37a2a",
+  "publishedAt": "2026-12-22T09:45:10.427Z",
+  "notes": "Added in-app Check for updates button in Settings (with SHA-256 & signing certificate verification) and optimized Dross Ultra speed (40 ms crisp slides + zero-timer dispatch)."
+}
