@@ -1,12 +1,12 @@
 {
   "appId": "com.throwryuken.sacred2048",
   "appName": "SACRED 2048",
-  "versionName": "55.8.0",
-  "versionCode": 55800,
-  "apkUrl": "https://github.com/throwryuken/app-releases/releases/download/sacred-2048-v55.8.0/SACRED-2048-v55.8.0.APK",
-  "apkSize": 34744664,
-  "apkSha256": "558c7e942a79895e7f0f5c6c75dfe9d0d8dcb7a548ceef1b0bd160571bccea20",
+  "versionName": "55.9.0",
+  "versionCode": 55900,
+  "apkUrl": "https://github.com/throwryuken/app-releases/releases/download/sacred-2048-v55.9.0/SACRED-2048-v55.9.0.APK",
+  "apkSize": 34748760,
+  "apkSha256": "ede0a1f0a0c1b9e2a8c5354f3b70d1f6e93bab61f2b119e2b19d7f856c31f380",
   "certSha256": "528f07ef18802fa013fe262f945fc42367ac9182487e88f78ee8303085f37a2a",
-  "publishedAt": "2026-12-22T19:44:55.322394Z",
-  "notes": "Dross Ultra slide restored exactly as in v55.6.0 (40 ms slide). Early stopping is not included."
+  "publishedAt": "2026-12-22T20:32:57.630Z",
+  "notes": "Dross Ultra keeps the visible 40 ms slide and exact-next-board prefetch, with a 15 ms post-slide deadline using the deepest shared completed depth. No early stopping."
 }
