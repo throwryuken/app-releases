@@ -1,12 +1,12 @@
 {
   "appId": "com.throwryuken.sacred2048",
   "appName": "SACRED 2048",
-  "versionName": "55.6.0",
-  "versionCode": 55600,
-  "apkUrl": "https://github.com/throwryuken/app-releases/releases/download/sacred-2048-v55.6.0/SACRED-2048-v55.6.0.APK",
-  "apkSize": 34761247,
-  "apkSha256": "8a33159bd274ee5dc3106885d58e11bbe8d3617b9a3631266c5f9da6c1310fc1",
+  "versionName": "55.7.0",
+  "versionCode": 55700,
+  "apkUrl": "https://github.com/throwryuken/app-releases/releases/download/sacred-2048-v55.7.0/SACRED-2048-v55.7.0.APK",
+  "apkSize": 34744664,
+  "apkSha256": "b73b1839c9cd0aa97f42bae06527341a4af6114192e323be855475f8e90a2a5d",
   "certSha256": "528f07ef18802fa013fe262f945fc42367ac9182487e88f78ee8303085f37a2a",
-  "publishedAt": "2026-12-22T09:45:10.427Z",
-  "notes": "Added in-app Check for updates button in Settings (with SHA-256 & signing certificate verification) and optimized Dross Ultra speed (40 ms crisp slides + zero-timer dispatch)."
+  "publishedAt": "2026-12-22T16:29:20.745Z",
+  "notes": "Dross Ultra jump: during Ultra, tiles move directly to their final cells with no slide. Manual moves keep their slide animation."
 }
