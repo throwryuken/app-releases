@@ -1,12 +1,12 @@
 {
   "appId": "com.throwryuken.wakeyjakey",
   "appName": "Wakey Jakey",
-  "versionName": "1.0.5",
-  "versionCode": 105,
-  "apkUrl": "https://github.com/throwryuken/app-releases/releases/download/wakey-jakey-v1.0.5/WAKEY-JAKEY-v1.0.5.APK",
-  "apkSize": 15498296,
-  "apkSha256": "b97dc36a967482023422825a0241e42973276e547a0e902e6e04d8c0be8fe656",
+  "versionName": "1.0.6",
+  "versionCode": 106,
+  "apkUrl": "https://github.com/throwryuken/app-releases/releases/download/wakey-jakey-v1.0.6/WAKEY-JAKEY-v1.0.6.APK",
+  "apkSize": 15465472,
+  "apkSha256": "060126bc5c63cdc4eeaa3ecdad5a96219606a290ff4cfbce9377f8752b164074",
   "certSha256": "658ca8ca07bf1aa53aceb308a80d87e6a7e8aa708d5a22d7be661b694061986b",
-  "publishedAt": "2026-12-22T22:26:13.000Z",
-  "notes": "Added in-app updater (Presets header Updates button + silent auto-check on open). One-time reinstall required (new dedicated release key)."
+  "publishedAt": "2026-12-23T09:57:39.250Z",
+  "notes": "Removed Aggressive Wake-Up mode (unlimited snooze, normal sound, 100% sunrise light); expanded offline voice commands (clear/delete/on/off all, delete by time, cancel next, move, skip next/tomorrow, nap/relative alarms, status + optional TTS, sunset, midnight light, brightness/dim); custom snooze length (5/9/10/15m, default 9m); one-tap Skip next toggle on repeating alarms. Installs in-place over v1.0.5."
 }
