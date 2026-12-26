@@ -1,12 +1,12 @@
 {
   "appId": "com.throwryuken.mediagrappler",
   "appName": "MEDIA GRAPPLER",
-  "versionName": "2.4.1",
-  "versionCode": 20401,
-  "apkUrl": "https://github.com/throwryuken/app-releases/releases/download/media-grappler-v2.4.1/MEDIA-GRAPPLER-v2.4.1.APK",
-  "apkSize": 59727143,
-  "apkSha256": "cb3cbd2c27bed588461a7ded21f936bc7ab750cbedc63e063209f77bfcd9d649",
+  "versionName": "2.5.0",
+  "versionCode": 20500,
+  "apkUrl": "https://github.com/throwryuken/app-releases/releases/download/media-grappler-v2.5.0/MEDIA-GRAPPLER-v2.5.0.APK",
+  "apkSize": 59739431,
+  "apkSha256": "2813c4bdf64579f9865543460d5be6d5411520997420eb9e472db71140070c16",
   "certSha256": "2331ad41576a8b8234941021f3b5ba0a88ab1b3e4d4f5ebe507d7e0fae137957",
-  "publishedAt": "2026-12-22T22:26:13.000Z",
-  "notes": "Added in-app updater (Settings Check for updates button + silent auto-check on open). One-time reinstall required (new dedicated release key)."
+  "publishedAt": "2026-12-26T20:22:33.857Z",
+  "notes": "Permanent live WebView login (fixed mobile UA, CookieManager.flush, fresh cookies per download, refreshed cookie write-back preserving HttpOnly, one-tap Reconnect prompt, YouTube logins), launch yt-dlp check + update-and-retry-once, request pacing, QuickJS + remote EJS components, failure log & plain-English errors. Installs in-place over v2.4.1."
 }
