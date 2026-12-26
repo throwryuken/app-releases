@@ -1,12 +1,12 @@
 {
   "appId": "com.throwryuken.mediagrappler",
   "appName": "MEDIA GRAPPLER",
-  "versionName": "2.5.0",
-  "versionCode": 20500,
-  "apkUrl": "https://github.com/throwryuken/app-releases/releases/download/media-grappler-v2.5.0/MEDIA-GRAPPLER-v2.5.0.APK",
+  "versionName": "2.5.1",
+  "versionCode": 20501,
+  "apkUrl": "https://github.com/throwryuken/app-releases/releases/download/media-grappler-v2.5.1/MEDIA-GRAPPLER-v2.5.1.APK",
   "apkSize": 59739431,
-  "apkSha256": "2813c4bdf64579f9865543460d5be6d5411520997420eb9e472db71140070c16",
+  "apkSha256": "75b5be85882b0591ef727a383f4aeb3bd2f1f1ad08a4d91e2a52aaf5c91e858d",
   "certSha256": "2331ad41576a8b8234941021f3b5ba0a88ab1b3e4d4f5ebe507d7e0fae137957",
-  "publishedAt": "2026-12-26T20:22:33.857Z",
-  "notes": "Permanent live WebView login (fixed mobile UA, CookieManager.flush, fresh cookies per download, refreshed cookie write-back preserving HttpOnly, one-tap Reconnect prompt, YouTube logins), launch yt-dlp check + update-and-retry-once, request pacing, QuickJS + remote EJS components, failure log & plain-English errors. Installs in-place over v2.4.1."
+  "publishedAt": "2026-12-26T23:19:44.000Z",
+  "notes": "Restores the visible Check for updates button in Settings, right below the yt-dlp updater (dropped from the v2.5.0 UI). Everything else unchanged from v2.5.0. Installs in place over v2.5.0 (same release key)."
 }
