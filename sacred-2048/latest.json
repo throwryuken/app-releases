@@ -1,12 +1,12 @@
 {
   "appId": "com.throwryuken.sacred2048",
   "appName": "SACRED 2048",
-  "versionName": "55.10.0",
-  "versionCode": 551000,
-  "apkUrl": "https://github.com/throwryuken/app-releases/releases/download/sacred-2048-v55.10.0/SACRED-2048-v55.10.0.APK",
-  "apkSize": 34765343,
-  "apkSha256": "b9edae31977aed7212c0dd98a32bef6780fd546b01ff21de5bf4caa8def151e5",
+  "versionName": "55.11.0",
+  "versionCode": 551100,
+  "apkUrl": "https://github.com/throwryuken/app-releases/releases/download/sacred-2048-v55.11.0/SACRED-2048-v55.11.0.APK",
+  "apkSize": 35265850,
+  "apkSha256": "bdfa237f5d2c9d714d409f29f7e83b8715d79e82e0ee7c9783f4c18fd16a6b3a",
   "certSha256": "528f07ef18802fa013fe262f945fc42367ac9182487e88f78ee8303085f37a2a",
-  "publishedAt": "2026-12-22T22:26:13.000Z",
-  "notes": "Added silent auto-check for updates on app open and pinned release signing cert SHA-256 alongside manual Check for updates button."
+  "publishedAt": "2026-12-27T14:48:58.000Z",
+  "notes": "Suriel's Redemption: every tile under 128 becomes a 128 (sealed-board fallback and score unchanged). Full art, glows and VFX overhaul. Desktop Dross Ultra slide timing tightened; mobile Ultra timing unchanged. Check for updates button and silent auto-check on open kept. Same signing key as v55.10.0; installs in place."
 }
