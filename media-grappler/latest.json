@@ -1,12 +1,12 @@
 {
   "appId": "com.throwryuken.mediagrappler",
   "appName": "MEDIA GRAPPLER",
-  "versionName": "2.5.1",
-  "versionCode": 20501,
-  "apkUrl": "https://github.com/throwryuken/app-releases/releases/download/media-grappler-v2.5.1/MEDIA-GRAPPLER-v2.5.1.APK",
-  "apkSize": 59739431,
-  "apkSha256": "75b5be85882b0591ef727a383f4aeb3bd2f1f1ad08a4d91e2a52aaf5c91e858d",
+  "versionName": "2.5.2",
+  "versionCode": 20502,
+  "apkUrl": "https://github.com/throwryuken/app-releases/releases/download/media-grappler-v2.5.2/MEDIA-GRAPPLER-v2.5.2.APK",
+  "apkSize": 59743527,
+  "apkSha256": "20ac905d0dd236b497986e3d03409128dd852ba426f1ff5ac103b7094fb17e22",
   "certSha256": "2331ad41576a8b8234941021f3b5ba0a88ab1b3e4d4f5ebe507d7e0fae137957",
-  "publishedAt": "2026-12-26T23:19:44.000Z",
-  "notes": "Restores the visible Check for updates button in Settings, right below the yt-dlp updater (dropped from the v2.5.0 UI). Everything else unchanged from v2.5.0. Installs in place over v2.5.0 (same release key)."
+  "publishedAt": "2026-12-28T02:11:53.000Z",
+  "notes": "Facebook/Instagram downloads that fail with the saved sign-in retry once without cookies. Fixes the updater install crash (FileProvider authority is now .files, matching the manifest). The update download retries up to 3 times and resumes with HTTP Range after a dropped connection. Keeps the visible Check for updates button and the silent update check on app open. Installs in place over v2.5.1 (same release key)."
 }
