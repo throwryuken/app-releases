@@ -1,12 +1,12 @@
 {
   "appId": "com.throwryuken.sacred2048",
   "appName": "SACRED 2048",
-  "versionName": "55.12.0",
-  "versionCode": 551200,
-  "apkUrl": "https://github.com/throwryuken/app-releases/releases/download/sacred-2048-v55.12.0/SACRED-2048-v55.12.0.APK",
-  "apkSize": 36376359,
-  "apkSha256": "9f8d9f3a1adb0beedeeec5576a6f063d108c17c0e6ef54b6cc4ef79cc492401c",
+  "versionName": "55.13.0",
+  "versionCode": 551300,
+  "apkUrl": "https://github.com/throwryuken/app-releases/releases/download/sacred-2048-v55.13.0/SACRED-2048-v55.13.0.APK",
+  "apkSize": 36384551,
+  "apkSha256": "9378b11c3280613034efb7eed61b69978af9d5ee1f138ca201e9ddf59efc86d3",
   "certSha256": "528f07ef18802fa013fe262f945fc42367ac9182487e88f78ee8303085f37a2a",
-  "publishedAt": "2026-12-29T05:41:26.000Z",
-  "notes": "Ink & Gold overhaul: 17 redrawn Ascension v2 portraits, 1-to-17 Ascension escalation with evolving board frames and environments, Cradle battlefield merge weight, combat-collision clash VFX, pre-clash tension arcs, and living aura. Check for updates button and silent auto-check on open kept. Same signing key as v55.11.0; installs in place."
+  "publishedAt": "2026-12-29T10:38:47.373Z",
+  "notes": "Tension power lines now connect every pair of tiles that can merge on the next move, growing stronger with rank, from a quiet thread to unstable lightning at Dreadgod and above. Adjacent pairs get a glowing seam, reduced motion shows static dim lines, and lines render more sharply on high-resolution screens. No gameplay changes. In-app Check for updates button and silent auto-check on open kept. Same signing key as v55.12.0; installs in place."
 }
