@@ -1,12 +1,12 @@
 {
   "appId": "com.throwryuken.sacred2048",
   "appName": "SACRED 2048",
-  "versionName": "55.16.0",
-  "versionCode": 551600,
-  "apkUrl": "https://github.com/throwryuken/app-releases/releases/download/sacred-2048-v55.16.0/SACRED-2048-v55.16.0.APK",
+  "versionName": "55.17.0",
+  "versionCode": 551700,
+  "apkUrl": "https://github.com/throwryuken/app-releases/releases/download/sacred-2048-v55.17.0/SACRED-2048-v55.17.0.APK",
   "apkSize": 36413422,
-  "apkSha256": "3262b5b1a53f8b4b7a740fcdb70c6397b23ac10b1a1e779aaa1b8b87428fbc5a",
+  "apkSha256": "537d0766dcab1e65bc46990d70906870697b6f1a0bb8d3abeaf771015b706dd4",
   "certSha256": "528f07ef18802fa013fe262f945fc42367ac9182487e88f78ee8303085f37a2a",
-  "publishedAt": "2026-12-30T04:36:02.000Z",
-  "notes": "Dross Ultra now jumps straight to each chosen position instead of sliding, and the waits between Ultra moves are removed, so Ultra plays noticeably faster. Ultra search depth and move quality are unchanged. Manual swipes, slides and saves are unchanged. In-app Check for updates button and silent auto-check on open kept. Same signing key as v55.15.0; installs in place."
+  "publishedAt": "2026-12-30T14:57:04.000Z",
+  "notes": "Dross Ultra auto-play returns to the faster v55.8 thinking limits. All v55.16 upgrades, including the no-slide Ultra jump, manual swipes and saves are kept. In-app Check for updates button and silent auto-check on open kept. Same signing key as v55.16.0; installs in place."
 }
