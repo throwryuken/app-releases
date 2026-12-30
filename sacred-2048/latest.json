@@ -1,12 +1,12 @@
 {
   "appId": "com.throwryuken.sacred2048",
   "appName": "SACRED 2048",
-  "versionName": "55.14.0",
-  "versionCode": 551400,
-  "apkUrl": "https://github.com/throwryuken/app-releases/releases/download/sacred-2048-v55.14.0/SACRED-2048-v55.14.0.APK",
+  "versionName": "55.15.0",
+  "versionCode": 551500,
+  "apkUrl": "https://github.com/throwryuken/app-releases/releases/download/sacred-2048-v55.15.0/SACRED-2048-v55.15.0.APK",
   "apkSize": 36409326,
-  "apkSha256": "a331cea0c67b8e77e9e1bfcb71336b0b626dbdbc324ea60aaf380a885721d749",
+  "apkSha256": "b8abcf3557153b31609e7e64c0918e2e6a29b9274ba410b48918a9e22a16a589",
   "certSha256": "528f07ef18802fa013fe262f945fc42367ac9182487e88f78ee8303085f37a2a",
-  "publishedAt": "2026-12-29T18:36:45.555Z",
-  "notes": "Restores and exceeds v55.8 Dross Ultra search depth & high-tile scores while running faster than v55.13, with zero visual or gameplay changes. Adds adaptive risk-tier search deadlines + time-credit bank + forced-move fast path, native fallback-race guard (tryConsumeCompleted), two-tier persistent native transposition table, and zero-long-task Ultra VFX scheduling (pre-rendered sprites, ResizeObserver, cached cell geometry, full 3x DPR tension lines kept). In-app Check for updates button and silent auto-check on open kept. Same signing key as v55.13.0; installs in place."
+  "publishedAt": "2026-12-30T02:01:59.808Z",
+  "notes": "Dross Ultra now searches deeper on every move to play the strongest move for high-score runs, and Ultra moves take longer as a result. Manual swipes and slides are faster and smoother, especially on mobile. Visuals, gameplay and saves are unchanged. In-app Check for updates button and silent auto-check on open kept. Same signing key as v55.14.0; installs in place."
 }
